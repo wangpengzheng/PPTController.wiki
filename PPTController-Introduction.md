@@ -1,20 +1,22 @@
-PPTController & PPTControllerHost are two apps which can help you control your PPT through your Phone.
+#PPTController & PPTControllerHost are two apps which can help you control your PPT through your Phone.
  
-PPTControllerHost is a Win form app which install on your computer side, which one you are going to have presentation. It will listen the control commands from PPTController to perform the followingoperations to your PPT, start your PPT, switch your PPT between "Fullscreen mode" with "Preview mode", navigate in your PPT.
+##PPTControllerHost
+Is a Win form app which install on your computer side, which one you are going to have presentation. It will listen the control commands from PPTController to perform the followingoperations to your PPT, start your PPT, switch your PPT between "Fullscreen mode" with "Preview mode", navigate in your PPT.
 
- 
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/1.png)
 
-PPTController is a Windows Phone app (currently only support windows phone platform) which installed your phone side. Send the control commands to PPTControllerHost after a connection was established between them.
-   
+##PPTController
+Is a Windows Phone app (currently only support windows phone platform) which installed your phone side. Send the control commands to PPTControllerHost after a connection was established between them.
+
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/4.png)
  
  
-Download & Installation 
+##Download & Installation 
 Click here to download both PPTController &PPTControllerHost package. Before the installation of PPTControllerHost. Please make sure your computer had installed .Net Framework 4.5
  
 How to config PPTController & PPTControllerHost?
 See PPTController& PPTControllerHost Functional description to learn it step by step.
  
-Common Problems?
+##Common Problems?
 See this page to if you meet similar problems.Strong recommend to read this page to get known of this app.
  
-
