@@ -3,12 +3,12 @@
 ##PPTControllerHost
 Is a Win form app which install on your computer side, which one you are going to have presentation. It will listen the control commands from PPTController to perform the followingoperations to your PPT, start your PPT, switch your PPT between "Fullscreen mode" with "Preview mode", navigate in your PPT.
 
-![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/1.png)
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Introduct_01.jpg)
 
 ##PPTController
 Is a Windows Phone app (currently only support windows phone platform) which installed your phone side. Send the control commands to PPTControllerHost after a connection was established between them.
 
-![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/4.png)
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Introduct_02.jpg)
  
  
 ##Download & Installation 
