@@ -15,8 +15,8 @@ Is a Windows Phone app (currently only support windows phone platform) which ins
 Click here to download both PPTController &PPTControllerHost package. Before the installation of PPTControllerHost. Please make sure your computer had installed .Net Framework 4.5
  
 How to config PPTController & PPTControllerHost?
-See PPTController& PPTControllerHost Functional description to learn it step by step.
+See [PPTController& PPTControllerHost Functional description](https://github.com/wangpengzheng/PPTController/wiki/PPTController-Feature-Guidance) to learn it step by step.
  
 ##Common Problems?
-See this page to if you meet similar problems.Strong recommend to read this page to get known of this app.
+See [this page](https://github.com/wangpengzheng/PPTController/wiki/Common-problems-while-use-PPTController) to if you meet similar problems.Strong recommend to read this page to get known of this app.
  
