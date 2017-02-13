@@ -1,12 +1,12 @@
 ## **Three kinds of connection mode for PPTController.**
-### 1. Wifi mode
+### 1. [Wifi mode][Wifi]
 When your computer and phone are under same wifi environment. Your phone will be able to detect all the computers which installed the PPTControllerHost. Click the Connect button in your PPTController to establish a connection between your computer and Phone.Then you will able to control your ppt through your Windows phone. 
 ###2. Bluetooth mode
 When your computer support Bluetooth feature or installed a bluetooth plug-in. You need to create a Receive COM port for receive the commands send from your phone. Enable the bluetooth auto detection both on your computer and phone. Paired them in your PPTController. 
 ###3. HotSpot
 HotSpot is for the case which didn't have a Wifi connection nor Bluetooth. It will help you build your own wifi base on your computer. Connect your computer base on the created wifi just like Wifi mode. This feature is supported by most of laptops and windows OS version >= win7.
 
-##For Wifi mode Pre-condition
+[Wifi]:##For Wifi mode Pre-condition
 1.	Need to setup the PPTController listener mode to Wifi. This is by default while opened PPTControllerHost.
 
 For the computers auto detect feature, please notice here,
