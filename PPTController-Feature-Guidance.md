@@ -12,11 +12,16 @@ HotSpot is for the case which didn't have a Wifi connection nor Bluetooth. It wi
 For the computers auto detect feature, please notice here,
 If your computers exist muti IP address like below, this feature will probably disabled. In this case you need to fill your computer’s IP address manually in PPTController.
 #Muti IP Sample
- 
+
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_01.png)
+
 In this case you need to try both IP address “196.254.80.80” and “192.168.1.101”, PPTController will give you connect result if you had correctly connected.
  
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_02.png)
 #Simple IP Sample,
  
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_03.png)
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_04.png)
  
 Here you simply need to select your computer and click connect.
 
@@ -24,19 +29,30 @@ Here you simply need to select your computer and click connect.
 1.	Need to setup the PPTController listener mode to Bluetooth.
 2.	Your Bluetooth was enable auto detect. 
 3.	The drive for Bluetooth had installed correctly. 
-4.	You need to create an Import COM port when you first use your Bluetooth.
- 
+
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_05.png)
+4.	You need to create an Import COM port when you first use your Bluetooth.  
+
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_06.png)
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_07.png)
  
 
 You windows will show the connected Windows phone.
- 
+
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_08.png)
 
 After install finished, 
 Pared your computer with your windows phone and click connect,
- 
+
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_10.png)
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_11.png)
  
 ##For HotSpot Pre-condition
 1.	Start your PPTControllerHost by Admin!
 2.	Need to setup the PPTController listener mode to Wifi.
+
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_12.png)
 3.	Start your HotSpot, Default IP will be 192.168.173.1
+
+![](https://github.com/wangpengzheng/PPTController/blob/master/PPTController%20Documentation/Pics/Fea_13.png)
  
